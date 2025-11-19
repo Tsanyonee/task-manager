@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif, comic-sans;
+  margin: 0;
+  padding: 20px;
+}
+h1 {
+  color: #333;
+}
+form {
+  margin: 20px 0;
+}
+input {
+  padding: 8px;
+  width: 300px;
+}
+button {
+  padding: 8px 15px;
+  background: #66B032;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
